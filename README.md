@@ -1,4 +1,4 @@
-# Indonesian Stock News Sentiment Analysis Pipeline
+# Pipeline Berita Otomatis
 
 > **Status Pengerjaan : Kapan-Kapan**
 > ## Workflow
